@@ -4,3 +4,4 @@ tests/
 environment/.env*
 environment/
 vendor/
+logs/

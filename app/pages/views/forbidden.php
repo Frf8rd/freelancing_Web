@@ -1,9 +1,4 @@
-<?php
-$pageTitle = 'Acces restricționat';
-require __DIR__ . '/../../components/header.php';
-?>
 <section class="page">
     <h1>Acces restricționat</h1>
-    <p>Pagina de administrare este disponibilă numai rolului de administrator. Autentificăte cu <?= htmlspecialchars(EMAIL_ADMIN) ?> pina cind.</p>
+    <p>Nu ai dreptul să accesezi această pagină. <a href="index.php?page=login">Autentifică-te</a> cu un cont potrivit.</p>
 </section>
-<?php require __DIR__ . '/../../components/footer.php'; ?>

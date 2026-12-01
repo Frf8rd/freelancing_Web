@@ -2,7 +2,6 @@
 
 define("NUME_PROIECT", "FreelanceHub");
 define("VERSIUNE_APLICATIE", "2.0");
-define("EMAIL_ADMIN", "admin@freelancehub.local");
 
 
 $menuItems = [

@@ -25,3 +25,17 @@
 .form-message.success { border-color: #72d6a0; }
 .form-message.error { border-color: #ff6b6b; }
 .auth-link a { color: var(--pink); }
+
+.field-error { display: block; color: #ff6b6b; font-size: 14px; margin-top: 4px; }
+.table-wrap { overflow-x: auto; margin-top: 20px; }
+.data-table { width: 100%; border-collapse: collapse; }
+.data-table th, .data-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; color: var(--white); vertical-align: top; }
+.data-table th { color: var(--pink); font-weight: 500; }
+.data-table form { display: inline; }
+.data-table .btn, .btn.small { margin-top: 0; padding: 6px 14px; font-size: 12px; }
+.content-panel input[type="checkbox"] { width: auto; }
+.content-panel select { width: 100%; padding: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--white); font: inherit; }
+.content-panel h2 + h2, .content-panel .table-wrap + h2 { margin-top: 36px; }
+.filter-form { display: flex; gap: 12px; flex-wrap: wrap; align-items: end; }
+.filter-form .btn { margin-top: 0; }
+.login-box .field-error { grid-column: 2; }

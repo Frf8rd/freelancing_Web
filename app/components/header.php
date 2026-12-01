@@ -63,3 +63,4 @@ $js          = $js ?? [];
     </aside>
 
     <main class="site-body">
+    <?= show_flash() ?>
